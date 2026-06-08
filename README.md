@@ -1,4 +1,4 @@
-# 🍷 Wine Quality — Random Forest ile Şarap Kalitesi Tahmini
+#  Wine Quality — Random Forest ile Şarap Kalitesi Tahmini
 
 > **BLM0463 Veri Madenciliği — Dönem Projesi**
 
@@ -6,7 +6,7 @@ Bu proje, UCI Machine Learning Repository'den alınan **Wine Quality** veri seti
 
 ---
 
-## 📋 İçindekiler
+##  İçindekiler
 
 - [Proje Hakkında](#-proje-hakkında)
 - [Veri Seti](#-veri-seti)
@@ -20,7 +20,7 @@ Bu proje, UCI Machine Learning Repository'den alınan **Wine Quality** veri seti
 
 ---
 
-## 🎯 Proje Hakkında
+##  Proje Hakkında
 
 Bu çalışmada şarabın fizikokimyasal özelliklerinden yola çıkarak kalitesinin tahmin edilmesi amaçlanmıştır. Orijinal veri setindeki kalite skoru (3–9 arası) **ikili sınıflandırma** problemine dönüştürülmüştür:
 
@@ -33,7 +33,7 @@ Proje kapsamında **Keşifsel Veri Analizi (EDA)**, **Random Forest modeli**, **
 
 ---
 
-## 📊 Veri Seti
+##  Veri Seti
 
 - **Kaynak:** [UCI Machine Learning Repository — Wine Quality (ID: 186)](https://archive.ics.uci.edu/dataset/186/wine+quality)
 - **Toplam Örnek Sayısı:** 6.497 (Kırmızı + Beyaz şarap)
@@ -72,7 +72,7 @@ Proje kapsamında **Keşifsel Veri Analizi (EDA)**, **Random Forest modeli**, **
 
 ---
 
-## 📁 Proje Yapısı
+##  Proje Yapısı
 
 ```
 wine_quality/
@@ -90,7 +90,7 @@ wine_quality/
 
 ---
 
-## 🔍 Keşifsel Veri Analizi (EDA)
+##  Keşifsel Veri Analizi (EDA)
 
 ### Kalite Skoru Dağılımı
 
@@ -143,7 +143,7 @@ param_grid = {
 
 ---
 
-## 📈 Sonuçlar
+##  Sonuçlar
 
 ### Değerlendirme Metrikleri
 
@@ -176,9 +176,9 @@ Model **0.9137** AUC değeri ile oldukça başarılı bir ayrım performansı se
 
 Random Forest modeline göre şarap kalitesini belirleyen en önemli özellikler:
 
-1. 🥇 **alcohol** — Alkol oranı
-2. 🥈 **density** — Yoğunluk
-3. 🥉 **chlorides** — Klorürler
+1.  **alcohol** — Alkol oranı
+2.  **density** — Yoğunluk
+3.  **chlorides** — Klorürler
 
 ![Özellik Önemi](feature_importance.png)
 
@@ -190,7 +190,7 @@ Ağaç sayısının artmasıyla OOB hata oranının nasıl değiştiği aşağı
 
 ---
 
-## 🚀 Kurulum ve Çalıştırma
+##  Kurulum ve Çalıştırma
 
 ### Gereksinimler
 
@@ -209,7 +209,7 @@ Notebook içindeki hücreleri sırasıyla çalıştırarak tüm analizi ve model
 
 ---
 
-## 📄 Lisans
+##  Lisans
 
 Bu proje eğitim amaçlı hazırlanmıştır. Veri seti [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/186/wine+quality) tarafından sağlanmaktadır.
 
